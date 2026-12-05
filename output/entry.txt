@@ -1,0 +1,4 @@
+Name: Rulebook Rebellion
+Hook: Draft three rules from a rulebook that rewrites the dungeon's physics, then survive the five rooms they create — no two runs ever share the same rules.
+Core loop: In the first 30 seconds you pick three rules from a hand of five, step into a five-room dungeon, and discover what your rules actually do when the floor turns to lava.
+Why replay: A 100-rule deck makes 161,700 possible drafts, colliding rules open new strategies, and every run reshuffles the rooms, loot and boss — with one daily draft the whole world plays once.
